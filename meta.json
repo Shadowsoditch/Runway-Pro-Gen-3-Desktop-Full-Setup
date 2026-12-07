@@ -1,0 +1,25 @@
+{
+  "repo": "runway-pro-gen-3-desktop-full-setup",
+  "product": "Runway Pro",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "runway-pro",
+    "runway",
+    "runway-windows",
+    "video-ai",
+    "generative-video",
+    "creative-ai",
+    "ai-desktop",
+    "llm-tools",
+    "windows-tools",
+    "desktop-package"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Runway Pro Windows Setup",
+  "preview_image": "banner.png"
+}
